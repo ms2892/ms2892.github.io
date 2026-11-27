@@ -148,7 +148,12 @@
 
 @media (min-width: 1024px) {
   #experience .career-chronology > li + li {
+    padding-block: var(--s-2) 2px;
     border-top: 1px solid var(--career-rule);
+  }
+
+  #experience .career-chronology > li + li::before {
+    inset-block-start: 14px;
   }
 }
 
@@ -159,6 +164,8 @@
     gap: 1px;
     padding-block: 3px;
   }
+
+  #experience .career-chronology > li + li { padding-block-end: 0; }
 
   #experience .career-chronology > li::before {
     inset-block-start: 12px;

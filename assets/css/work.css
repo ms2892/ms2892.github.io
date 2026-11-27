@@ -11,7 +11,7 @@
 .engineering .mo-wh__text {
   max-width: 28ch;
   font-size: clamp(25px, 2.6vw, 37px);
-  line-height: 1.15;
+  line-height: 1.3;
 }
 
 .engineering .work-details {
@@ -431,6 +431,8 @@
 }
 
 @media (max-width: 639px) {
+  #work { --padt: 88px; }
+
   .engineering .work-primary .work-feature {
     grid-template-rows: auto 1fr;
     margin-block: var(--s-5) 0;
