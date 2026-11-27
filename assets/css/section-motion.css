@@ -1,0 +1,24 @@
+html { scroll-snap-type: y mandatory; }
+
+[data-section-chapter] {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+[data-section-chapter]::after {
+  position: absolute;
+  inset: 0;
+  background: url("../../media/portfolio/paper-grain.webp") repeat;
+  opacity: .44;
+  pointer-events: none;
+  content: "";
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-snap-type: y proximity; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  html:has(:focus-visible) { scroll-behavior: auto; }
+}

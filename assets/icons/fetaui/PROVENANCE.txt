@@ -1,0 +1,9 @@
+fetaUI Free, sharp SVG icons
+
+Source revision: 8a0b8a32a1ff58559da0ea011bc2071d57ef39d7
+Project: https://github.com/PouyaL/feta-ui/tree/8a0b8a32a1ff58559da0ea011bc2071d57ef39d7
+Source paths: svg/sharp/arrow-up-right.svg, svg/sharp/download.svg, svg/sharp/x.svg
+Corresponding React package manifest: @fetaui/react 0.2.0
+Copyright (c) 2026 fetaUI. MIT License.
+The upstream repository also supplies a third-party MIT notice for Hugeicons (c) 2025.
+Retain LICENSE and THIRD-PARTY-NOTICES.txt when redistributing these icons.
